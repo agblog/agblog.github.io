@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anurag Dobade | Professional Credentials Portfolio</title>
+    <title>Anurag Dobade | Certifications &amp; Credentials</title>
     <style>
         :root {
             --bg: #0b0f17;
@@ -35,6 +35,11 @@
             border-bottom: 1px solid var(--border);
             padding-bottom: 24px;
             margin-bottom: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 16px;
         }
 
         h1 {
@@ -53,6 +58,33 @@
             text-decoration: none;
         }
 
+        .title-meta a:hover {
+            text-decoration: underline;
+        }
+
+        .top-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .nav-btn {
+            background-color: var(--surface);
+            color: var(--accent);
+            border: 1px solid var(--border);
+            padding: 7px 14px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: 0.15s;
+        }
+
+        .nav-btn:hover {
+            border-color: var(--accent);
+            background-color: var(--surface-hover);
+            color: #ffffff;
+        }
+
         .section {
             margin-bottom: 44px;
         }
@@ -67,14 +99,12 @@
             border-bottom: 1px solid var(--border);
         }
 
-        /* Professional Grid Component */
         .grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 20px;
         }
 
-        /* Interactive Human-Designed Certification Card */
         .cert-card {
             background-color: var(--surface);
             border: 1px solid var(--border);
@@ -111,7 +141,6 @@
             color: var(--text-muted);
         }
 
-        /* Small Visual Certificate Thumbnail Icon */
         .cert-thumb-container {
             width: 50px;
             height: 65px;
@@ -129,14 +158,14 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
-            opacity: 0.8;
+            opacity: 0.85;
             transition: opacity 0.15s;
         }
 
         .cert-card:hover .cert-thumb {
             opacity: 1;
         }
-        /* Single List Block Styling */
+
         .list-box {
             background-color: var(--surface);
             border: 1px solid var(--border);
@@ -153,6 +182,7 @@
             text-decoration: none;
             color: inherit;
             transition: color 0.15s;
+            gap: 12px;
         }
 
         .list-row:last-child {
@@ -187,6 +217,28 @@
             white-space: nowrap;
         }
 
+        .sub-links {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .pill-link {
+            font-size: 0.8rem;
+            padding: 4px 10px;
+            border-radius: 4px;
+            background-color: #1b2234;
+            border: 1px solid var(--border);
+            color: var(--accent);
+            text-decoration: none;
+            transition: 0.15s;
+        }
+
+        .pill-link:hover {
+            border-color: var(--accent-gold);
+            color: #ffffff;
+        }
+
         footer {
             margin-top: 60px;
             padding-top: 20px;
@@ -201,10 +253,16 @@
 
 <div class="container">
     <header>
-        <h1>Anurag Dobade</h1>
-        <div class="title-meta">
-            Senior Database Administrator // 
-            <a href="https://microsoft.com" target="_blank">Verified Microsoft Transcript</a>
+        <div>
+            <h1>Anurag Dobade</h1>
+            <div class="title-meta">
+                Senior Database Administrator // 
+                <a href="https://microsoft.com" target="_blank">Microsoft Certification Profile</a>
+            </div>
+        </div>
+        <div class="top-buttons">
+            <a href="../resume/" class="nav-btn">📄 Resume / CV</a>
+            <a href="../" class="nav-btn">🌐 Main Page</a>
         </div>
     </header>
 
@@ -217,7 +275,7 @@
                 <div class="cert-meta-text">Sony Infosys, Nanded • 5-Year Full-Time Tenure (Feb 2010 – Mar 2015)</div>
             </div>
             <div class="cert-thumb-container">
-                <img src="images/sony_infosys_experience.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                <img src="images/sony_infosys_experience.png" alt="Experience Certificate" class="cert-thumb" onerror="this.style.display='none';">
             </div>
         </a>
     </div>
@@ -230,40 +288,41 @@
             <a href="images/azure_dba_cert.png" target="_blank" class="cert-card">
                 <div class="cert-info">
                     <div class="cert-title">Azure Database Administrator Associate</div>
-                    <div class="cert-meta-text">ID: B34954-T15DDC • Nov 2021</div>
+                    <div class="cert-meta-text">Credential ID: B34954-T15DDC • Nov 2021</div>
                 </div>
                 <div class="cert-thumb-container">
-                    <img src="images/azure_dba_cert.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                    <img src="images/azure_dba_cert.png" alt="Azure DBA" class="cert-thumb" onerror="this.style.display='none';">
                 </div>
             </a>
 
             <a href="images/mcsa_2016_cert.png" target="_blank" class="cert-card">
                 <div class="cert-info">
                     <div class="cert-title">MCSA: SQL 2016 Database Administration</div>
-                    <div class="cert-meta-text">ID: 6AB4AB-DA2D60 • Jan 2021</div>
+                    <div class="cert-meta-text">Credential ID: 6AB4AB-DA2D60 • Jan 2021</div>
                 </div>
                 <div class="cert-thumb-container">
-                    <img src="images/mcsa_2016_cert.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                    <img src="images/mcsa_2016_cert.png" alt="MCSA SQL 2016" class="cert-thumb" onerror="this.style.display='none';">
                 </div>
             </a>
 
             <a href="images/azure_fundamentals_cert.png" target="_blank" class="cert-card">
                 <div class="cert-info">
                     <div class="cert-title">Microsoft Certified: Azure Fundamentals</div>
-                    <div class="cert-meta-text">ID: 71CXF9-65DDD4 • Jun 2020</div>
+                    <div class="cert-meta-text">Credential ID: 71CXF9-65DDD4 • Jun 2020</div>
                 </div>
                 <div class="cert-thumb-container">
-                    <img src="images/azure_fundamentals_cert.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                    <img src="images/azure_fundamentals_cert.png" alt="Azure Fundamentals" class="cert-thumb" onerror="this.style.display='none';">
                 </div>
             </a>
 
-            <a href="images/rhcsa_cert.png" target="_blank" class="cert-card">
+            <a href="https://googleusercontent.com" target="_blank" class="cert-card">
                 <div class="cert-info">
                     <div class="cert-title">Red Hat Certified System Administrator (RHCSA)</div>
-                    <div class="cert-meta-text">Core Linux Infrastructure Track</div>
+                    <div class="cert-meta-text">Red Hat Enterprise Linux Certification • Click to View</div>
+
                 </div>
                 <div class="cert-thumb-container">
-                    <img src="images/rhcsa_cert.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                    <img src="https://googleusercontent.com" alt="RHCSA" class="cert-thumb" onerror="this.style.display='none';">
                 </div>
             </a>
 
@@ -272,13 +331,13 @@
 
     <!-- Section 3: Exams Passed -->
     <div class="section">
-        <h2>Exams Passed</h2>
+        <h2>Microsoft Exams Passed</h2>
         <div class="list-box">
             
             <a href="images/dp300_exam.png" target="_blank" class="list-row">
                 <div class="row-left">
                     <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="images/dp300_exam.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                        <img src="images/dp300_exam.png" alt="DP-300" class="cert-thumb" onerror="this.style.display='none';">
                     </div>
                     <div class="row-text"><span class="item-code">DP-300</span> Administering Microsoft Azure SQL Solutions</div>
                 </div>
@@ -288,9 +347,9 @@
             <a href="images/exam765_exam.png" target="_blank" class="list-row">
                 <div class="row-left">
                     <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="images/exam765_exam.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                        <img src="images/exam765_exam.png" alt="70-765" class="cert-thumb" onerror="this.style.display='none';">
                     </div>
-                    <div class="row-text"><span class="item-code">Exam 765</span> Provisioning SQL Databases</div>
+                    <div class="row-text"><span class="item-code">70-765</span> Provisioning SQL Databases</div>
                 </div>
                 <span class="row-date">Jan 19, 2021</span>
             </a>
@@ -298,9 +357,9 @@
             <a href="images/exam764_exam.png" target="_blank" class="list-row">
                 <div class="row-left">
                     <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="images/exam764_exam.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                        <img src="images/exam764_exam.png" alt="70-764" class="cert-thumb" onerror="this.style.display='none';">
                     </div>
-                    <div class="row-text"><span class="item-code">Exam 764</span> Administering a SQL Database Infrastructure</div>
+                    <div class="row-text"><span class="item-code">70-764</span> Administering a SQL Database Infrastructure</div>
                 </div>
                 <span class="row-date">May 28, 2020</span>
             </a>
@@ -313,46 +372,67 @@
         <h2>Technical Training &amp; Practical Track</h2>
         <div class="list-box">
             
-            <a href="images/windows_troubleshooting_award.png" target="_blank" class="list-row">
+            <a href="https://googleusercontent.com" target="_blank" class="list-row">
                 <div class="row-left">
                     <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="images/windows_troubleshooting_award.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                        <img src="https://googleusercontent.com" alt="1st Place Award" class="cert-thumb" onerror="this.style.display='none';">
                     </div>
                     <div class="row-text"><strong>🏆 1st Place:</strong> Troubleshooting Windows Operating System (MGM Engg. College)</div>
                 </div>
+                <span class="row-date">View Certificate ↗</span>
             </a>
 
-            <a href="images/seed_infotech_redhat.png" target="_blank" class="list-row">
+            <div class="list-row">
                 <div class="row-left">
                     <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="images/seed_infotech_redhat.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                        <img src="https://googleusercontent.com" alt="SEED Red Hat" class="cert-thumb" onerror="this.style.display='none';">
                     </div>
-                    <div class="row-text">SEED Infotech: Red Hat Enterprise Linux Administration (Tracks I, II, &amp; III)</div>
+                    <div class="row-text">SEED Infotech, Pune: Red Hat Linux Administration</div>
                 </div>
+                <div class="sub-links">
+                    <a href="https://googleusercontent.com" target="_blank" class="pill-link">Admin I ↗</a>
+                    <a href="https://googleusercontent.com" target="_blank" class="pill-link">Admin II ↗</a>
+                    <a href="https://googleusercontent.com" target="_blank" class="pill-link">Admin III ↗</a>
+                </div>
+            </div>
+            <div class="list-row">
+                <div class="row-left">
+                    <div class="cert-thumb-container" style="width:35px; height:45px;">
+                        <img src="https://googleusercontent.com" alt="SEED Oracle" class="cert-thumb" onerror="this.style.display='none';">
+                    </div>
+                    <div class="row-text">SEED Infotech, Pune: Oracle Database Certification</div>
+                </div>
+                <div class="sub-links">
+                    <a href="https://googleusercontent.com" target="_blank" class="pill-link">SQL ↗</a>
+                    <a href="https://googleusercontent.com" target="_blank" class="pill-link">Admin I ↗</a>
+                    <a href="https://googleusercontent.com" target="_blank" class="pill-link">Admin II ↗</a>
+                </div>
+            </div>
+
+            <a href="https://googleusercontent.com" target="_blank" class="list-row">
+                <div class="row-left">
+                    <div class="cert-thumb-container" style="width:35px; height:45px;">
+                        <img src="https://googleusercontent.com" alt="Android Certificate" class="cert-thumb" onerror="this.style.display='none';">
+                    </div>
+                    <div class="row-text">Android Workshop Certificate of Participation</div>
+                </div>
+                <span class="row-date">View Certificate ↗</span>
             </a>
 
-            <a href="images/seed_infotech_sql_oracle.png" target="_blank" class="list-row">
+            <a href="https://googleusercontent.com" target="_blank" class="list-row">
                 <div class="row-left">
                     <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="images/seed_infotech_sql_oracle.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                        <img src="https://googleusercontent.com" alt="Networking Certificate" class="cert-thumb" onerror="this.style.display='none';">
                     </div>
-                    <div class="row-text">SEED Infotech: SQL &amp; Oracle Database Architecture (Tracks I &amp; II)</div>
+                    <div class="row-text">Computer Networking Workshop Certificate of Participation</div>
                 </div>
-            </a>
-
-            <a href="images/oracle_foundations.png" target="_blank" class="list-row">
-                <div class="row-left">
-                    <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="images/oracle_foundations.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
-                    </div>
-                    <div class="row-text">Oracle Database Foundations Training</div>
-                </div>
+                <span class="row-date">View Certificate ↗</span>
             </a>
 
         </div>
     </div>
 
-     <!-- Section 5: Academic Qualifications -->
+    <!-- Section 5: Academic Qualifications -->
     <div class="section">
         <h2>Academic &amp; Engineering Qualifications</h2>
         <div class="list-box">
@@ -360,44 +440,48 @@
             <a href="images/engineering_degree.png" target="_blank" class="list-row">
                 <div class="row-left">
                     <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="images/engineering_degree.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                        <img src="images/engineering_degree.png" alt="Engineering Degree" class="cert-thumb" onerror="this.style.display='none';">
                     </div>
-                    <div class="row-text">Engineering Degree Certificate (with Mark Sheets)</div>
+                    <div class="row-text">Bachelor of Engineering Degree Certificate (with Mark Sheets)</div>
                 </div>
+                <span class="row-date">View Document ↗</span>
             </a>
 
-            <a href="images/nicotc_hardware_networking_diploma.png" target="_blank" class="list-row">
+            <a href="https://googleusercontent.com" target="_blank" class="list-row">
                 <div class="row-left">
                     <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="images/nicotc_hardware_networking_diploma.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                        <img src="https://googleusercontent.com" alt="NICOTC Diploma" class="cert-thumb" onerror="this.style.display='none';">
                     </div>
-                    <div class="row-text">Diploma in Computer Hardware &amp; Networking Engineering (NICOTC // Grade A)</div>
+                    <div class="row-text">Diploma in Computer Hardware &amp; Networking Engineering (NICOTC • Grade A)</div>
                 </div>
+                <span class="row-date">View Certificate ↗</span>
             </a>
 
             <a href="images/diploma_certificate.png" target="_blank" class="list-row">
                 <div class="row-left">
                     <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="images/diploma_certificate.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                        <img src="images/diploma_certificate.png" alt="Diploma Certificate" class="cert-thumb" onerror="this.style.display='none';">
                     </div>
                     <div class="row-text">Diploma Certificate</div>
                 </div>
+                <span class="row-date">View Document ↗</span>
             </a>
 
             <a href="images/computer_networking_diploma.png" target="_blank" class="list-row">
                 <div class="row-left">
                     <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="images/computer_networking_diploma.png" alt="Thumb" class="cert-thumb" onerror="this.style.display='none';">
+                        <img src="images/computer_networking_diploma.png" alt="Computer Networking Diploma" class="cert-thumb" onerror="this.style.display='none';">
                     </div>
                     <div class="row-text">Diploma in Computer Networking</div>
                 </div>
+                <span class="row-date">View Document ↗</span>
             </a>
 
         </div>
     </div>
 
     <footer>
-        <p>Anurag Dobade • Verified Portfolio Directory • Hosted on GitHub Pages</p>
+        <p>Anurag Dobade • Verified Portfolio &amp; Credentials</p>
     </footer>
 </div>
 
