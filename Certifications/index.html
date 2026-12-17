@@ -8,7 +8,6 @@
         :root {
             --bg: #0b0f17;
             --surface: #121824;
-            --surface-hover: #1c2436;
             --border: #232d42;
             --text-main: #f3f4f6;
             --text-muted: #9ca3af;
@@ -72,7 +71,7 @@
 
         .nav-btn:hover {
             border-color: var(--accent);
-            background-color: var(--surface-hover);
+            background-color: #1c2436;
             color: #ffffff;
         }
 
@@ -104,16 +103,8 @@
             display: flex;
             gap: 16px;
             align-items: center;
-            text-decoration: none;
             color: inherit;
             border-left: 4px solid var(--accent);
-            transition: border-color 0.15s, background-color 0.15s, transform 0.15s;
-        }
-
-        a.cert-card:hover {
-            border-color: var(--accent-gold);
-            background-color: var(--surface-hover);
-            transform: translateY(-2px);
         }
 
         .cert-info {
@@ -141,31 +132,6 @@
             white-space: nowrap;
         }
 
-        .cert-thumb-container {
-            width: 50px;
-            height: 65px;
-            background: #1b2234;
-            border: 1px solid var(--border);
-            border-radius: 4px;
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-        }
-
-        .cert-thumb {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            opacity: 0.9;
-            transition: opacity 0.15s;
-        }
-
-        a.cert-card:hover .cert-thumb {
-            opacity: 1;
-        }
-
         .list-box {
             background-color: var(--surface);
             border: 1px solid var(--border);
@@ -179,24 +145,11 @@
             align-items: center;
             border-bottom: 1px solid var(--border);
             padding: 14px 0;
-            text-decoration: none;
-            color: inherit;
-            transition: color 0.15s;
             gap: 12px;
         }
 
         .list-row:last-child {
             border-bottom: none;
-        }
-
-        a.list-row:hover .row-text {
-            color: var(--accent);
-        }
-
-        .row-left {
-            display: flex;
-            align-items: center;
-            gap: 16px;
         }
 
         .row-text {
@@ -215,28 +168,6 @@
             color: var(--text-muted);
             font-size: 0.85rem;
             white-space: nowrap;
-        }
-
-        .sub-links {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-        }
-
-        .pill-link {
-            font-size: 0.8rem;
-            padding: 4px 10px;
-            border-radius: 4px;
-            background-color: #1b2234;
-            border: 1px solid var(--border);
-            color: var(--accent);
-            text-decoration: none;
-            transition: 0.15s;
-        }
-
-        .pill-link:hover {
-            border-color: var(--accent-gold);
-            color: #ffffff;
         }
 
         footer {
@@ -306,15 +237,13 @@
                 <span class="badge-verified">Microsoft</span>
             </div>
 
-            <a href="https://googleusercontent.com" target="_blank" class="cert-card">
+            <div class="cert-card">
                 <div class="cert-info">
                     <div class="cert-title">Red Hat Certified System Administrator (RHCSA)</div>
-                    <div class="cert-meta-text">Red Hat Enterprise Linux • View Certificate ↗</div>
+                    <div class="cert-meta-text">Core Linux Infrastructure Track</div>
                 </div>
-                <div class="cert-thumb-container">
-                    <img src="https://googleusercontent.com" alt="RHCSA" class="cert-thumb">
-                </div>
-            </a>
+                <span class="badge-verified">Red Hat</span>
+            </div>
 
         </div>
     </div>
@@ -326,23 +255,17 @@
         <div class="list-box">
             
             <div class="list-row">
-                <div class="row-left">
-                    <div class="row-text"><span class="item-code">DP-300</span> Administering Microsoft Azure SQL Solutions</div>
-                </div>
+                <div class="row-text"><span class="item-code">DP-300</span> Administering Microsoft Azure SQL Solutions</div>
                 <span class="row-date">Nov 6, 2021</span>
             </div>
 
             <div class="list-row">
-                <div class="row-left">
-                    <div class="row-text"><span class="item-code">70-765</span> Provisioning SQL Databases</div>
-                </div>
+                <div class="row-text"><span class="item-code">70-765</span> Provisioning SQL Databases</div>
                 <span class="row-date">Jan 19, 2021</span>
             </div>
 
             <div class="list-row">
-                <div class="row-left">
-                    <div class="row-text"><span class="item-code">70-764</span> Administering a SQL Database Infrastructure</div>
-                </div>
+                <div class="row-text"><span class="item-code">70-764</span> Administering a SQL Database Infrastructure</div>
                 <span class="row-date">May 28, 2020</span>
             </div>
 
@@ -354,63 +277,30 @@
         <h2>Technical Training &amp; Practical Track</h2>
         <div class="list-box">
             
-            <a href="https://googleusercontent.com" target="_blank" class="list-row">
-                <div class="row-left">
-                    <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="https://googleusercontent.com" alt="1st Place Award" class="cert-thumb">
-                    </div>
-                    <div class="row-text"><strong>🏆 1st Place:</strong> Troubleshooting Windows Operating System (MGM Engg. College)</div>
-                </div>
-                <span class="row-date">View Certificate ↗</span>
-            </a>
-
-            <div class="list-row" style="flex-wrap: wrap;">
-                <div class="row-left">
-                    <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="https://googleusercontent.com" alt="SEED Red Hat" class="cert-thumb">
-                    </div>
-                    <div class="row-text">SEED Infotech, Pune: Red Hat Linux Administration</div>
-                </div>
-                <div class="sub-links">
-                    <a href="https://googleusercontent.com" target="_blank" class="pill-link">Admin I ↗</a>
-                    <a href="https://googleusercontent.com" target="_blank" class="pill-link">Admin II ↗</a>
-                    <a href="https://googleusercontent.com" target="_blank" class="pill-link">Admin III ↗</a>
-                </div>
+            <div class="list-row">
+                <div class="row-text"><strong>🏆 1st Place:</strong> Troubleshooting Windows Operating System (MGM Engg. College)</div>
+                <span class="badge-verified">Award</span>
             </div>
 
-            <div class="list-row" style="flex-wrap: wrap;">
-                <div class="row-left">
-                    <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="https://googleusercontent.com" alt="SEED Oracle" class="cert-thumb">
-                    </div>
-                    <div class="row-text">SEED Infotech, Pune: Oracle Database Certification</div>
-                </div>
-                <div class="sub-links">
-                    <a href="https://googleusercontent.com" target="_blank" class="pill-link">SQL ↗</a>
-                    <a href="https://googleusercontent.com" target="_blank" class="pill-link">Admin I ↗</a>
-                    <a href="https://googleusercontent.com" target="_blank" class="pill-link">Admin II ↗</a>
-                </div>
+            <div class="list-row">
+                <div class="row-text">SEED Infotech, Pune: Red Hat Linux Administration (Admin I, II &amp; III)</div>
+                <span class="badge-verified">Red Hat</span>
             </div>
 
-            <a href="https://googleusercontent.com" target="_blank" class="list-row">
-                <div class="row-left">
-                    <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="https://googleusercontent.com" alt="Android Certificate" class="cert-thumb">
-                    </div>
-                    <div class="row-text">Android Workshop Certificate of Participation</div>
-                </div>
-                <span class="row-date">View Certificate ↗</span>
-            </a>
+            <div class="list-row">
+                <div class="row-text">SEED Infotech, Pune: Oracle Database Architecture (SQL, Admin I &amp; II)</div>
+                <span class="badge-verified">Oracle</span>
+            </div>
 
-            <a href="https://googleusercontent.com" target="_blank" class="list-row">
-                <div class="row-left">
-                    <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="https://googleusercontent.com" alt="Networking Certificate" class="cert-thumb">
-                    </div>
-                    <div class="row-text">Computer Networking Workshop Certificate of Participation</div>
-                </div>
-                <span class="row-date">View Certificate ↗</span>
-            </a>
+            <div class="list-row">
+                <div class="row-text">Android Workshop Certificate of Participation</div>
+                <span class="badge-verified">Workshop</span>
+            </div>
+
+            <div class="list-row">
+                <div class="row-text">Computer Networking Workshop Certificate of Participation</div>
+                <span class="badge-verified">Workshop</span>
+            </div>
 
         </div>
     </div>
@@ -421,26 +311,17 @@
         <div class="list-box">
             
             <div class="list-row">
-                <div class="row-left">
-                    <div class="row-text">Bachelor of Engineering Degree Certificate (with Mark Sheets)</div>
-                </div>
+                <div class="row-text">Bachelor of Engineering Degree Certificate (with Mark Sheets)</div>
                 <span class="badge-verified">Engineering</span>
             </div>
 
-            <a href="https://googleusercontent.com" target="_blank" class="list-row">
-                <div class="row-left">
-                    <div class="cert-thumb-container" style="width:35px; height:45px;">
-                        <img src="https://googleusercontent.com" alt="NICOTC Diploma" class="cert-thumb">
-                    </div>
-                    <div class="row-text">Diploma in Computer Hardware &amp; Networking Engineering (NICOTC • Grade A)</div>
-                </div>
-                <span class="row-date">View Certificate ↗</span>
-            </a>
+            <div class="list-row">
+                <div class="row-text">Diploma in Computer Hardware &amp; Networking Engineering (NICOTC • Grade A)</div>
+                <span class="badge-verified">Grade A</span>
+            </div>
 
             <div class="list-row">
-                <div class="row-left">
-                    <div class="row-text">Diploma in Computer Networking</div>
-                </div>
+                <div class="row-text">Diploma in Computer Networking</div>
                 <span class="badge-verified">Diploma</span>
             </div>
 
